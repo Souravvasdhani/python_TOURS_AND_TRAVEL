@@ -1,0 +1,41 @@
+Package_ID,Destination_ID,Destination,State,Package_Name,Duration_Days,Transport_Mode,Transport_Cost_Per_Person_INR,Hotel_Cost_Per_Night_INR,Food_Cost_Per_Day_INR,Sightseeing_Cost_Per_Person_INR,Other_Expenses_Per_Person_INR,Estimated_Total_Cost_Per_Person_INR,Package_Price_Per_Person_INR,Availability
+P01,D01,Jaipur,Rajasthan,Jaipur Tour,3,Bus,700,1500,600,1000,500,7000,8050,Available
+P02,D01,Jaipur,Rajasthan,Jaipur Tour,3,Train,900,1500,600,1000,500,7200,8280,Available
+P03,D01,Jaipur,Rajasthan,Jaipur Tour,3,Car,2500,1500,600,1000,500,8800,10120,Available
+P04,D01,Jaipur,Rajasthan,Jaipur Tour,3,Flight,3500,1500,600,1000,500,9800,11270,Available
+P05,D02,Udaipur,Rajasthan,Udaipur Tour,4,Bus,900,1800,650,1500,700,11100,12765,Available
+P06,D02,Udaipur,Rajasthan,Udaipur Tour,4,Train,1100,1800,650,1500,700,11300,12995,Available
+P07,D02,Udaipur,Rajasthan,Udaipur Tour,4,Car,3200,1800,650,1500,700,13400,15410,Available
+P08,D02,Udaipur,Rajasthan,Udaipur Tour,4,Flight,4200,1800,650,1500,700,14400,16560,Available
+P09,D03,Delhi,Delhi,Delhi Tour,3,Bus,500,1700,700,1200,600,7800,8970,Available
+P10,D03,Delhi,Delhi,Delhi Tour,3,Train,700,1700,700,1200,600,8000,9200,Available
+P11,D03,Delhi,Delhi,Delhi Tour,3,Car,2000,1700,700,1200,600,9300,10695,Available
+P12,D03,Delhi,Delhi,Delhi Tour,3,Flight,3000,1700,700,1200,600,10300,11845,Available
+P13,D04,Shimla,Himachal Pradesh,Shimla Tour,4,Bus,1100,1900,700,1500,800,11900,13685,Available
+P14,D04,Shimla,Himachal Pradesh,Shimla Tour,4,Train,1300,1900,700,1500,800,12100,13915,Available
+P15,D04,Shimla,Himachal Pradesh,Shimla Tour,4,Car,3800,1900,700,1500,800,14600,16790,Available
+P16,D04,Shimla,Himachal Pradesh,Shimla Tour,4,Flight,4500,1900,700,1500,800,15300,17595,Available
+P17,D05,Manali,Himachal Pradesh,Manali Tour,5,Bus,1850,2200,800,3000,1200,18850,21678,Available
+P18,D05,Manali,Himachal Pradesh,Manali Tour,5,Train,2300,2200,800,3000,1200,19300,22195,Available
+P19,D05,Manali,Himachal Pradesh,Manali Tour,5,Car,5000,2200,800,3000,1200,22000,25300,Available
+P20,D05,Manali,Himachal Pradesh,Manali Tour,5,Flight,5800,2200,800,3000,1200,22800,26220,Not Available
+P21,D06,Varanasi,Uttar Pradesh,Varanasi Tour,3,Bus,800,1400,550,900,500,6650,7647,Available
+P22,D06,Varanasi,Uttar Pradesh,Varanasi Tour,3,Train,1000,1400,550,900,500,6850,7877,Available
+P23,D06,Varanasi,Uttar Pradesh,Varanasi Tour,3,Car,2800,1400,550,900,500,8650,9948,Available
+P24,D06,Varanasi,Uttar Pradesh,Varanasi Tour,3,Flight,4000,1400,550,900,500,9850,11328,Available
+P25,D07,Goa,Goa,Goa Tour,4,Bus,2000,2800,1000,2500,1500,18400,21160,Available
+P26,D07,Goa,Goa,Goa Tour,4,Train,2600,2800,1000,2500,1500,19000,21850,Available
+P27,D07,Goa,Goa,Goa Tour,4,Car,5500,2800,1000,2500,1500,21900,25185,Available
+P28,D07,Goa,Goa,Goa Tour,4,Flight,5200,2800,1000,2500,1500,21600,24840,Available
+P29,D08,Mumbai,Maharashtra,Mumbai Tour,3,Bus,1200,2500,900,1500,1000,11400,13110,Available
+P30,D08,Mumbai,Maharashtra,Mumbai Tour,3,Train,1500,2500,900,1500,1000,11700,13455,Available
+P31,D08,Mumbai,Maharashtra,Mumbai Tour,3,Car,4000,2500,900,1500,1000,14200,16330,Available
+P32,D08,Mumbai,Maharashtra,Mumbai Tour,3,Flight,3800,2500,900,1500,1000,14000,16100,Available
+P33,D09,Rishikesh,Uttarakhand,Rishikesh Tour,4,Bus,700,1600,600,2000,700,10600,12190,Available
+P34,D09,Rishikesh,Uttarakhand,Rishikesh Tour,4,Train,900,1600,600,2000,700,10800,12420,Available
+P35,D09,Rishikesh,Uttarakhand,Rishikesh Tour,4,Car,3000,1600,600,2000,700,12900,14835,Available
+P36,D09,Rishikesh,Uttarakhand,Rishikesh Tour,4,Flight,4300,1600,600,2000,700,14200,16330,Not Available
+P37,D10,Amritsar,Punjab,Amritsar Tour,3,Bus,800,1500,600,1000,500,7100,8165,Available
+P38,D10,Amritsar,Punjab,Amritsar Tour,3,Train,1000,1500,600,1000,500,7300,8395,Available
+P39,D10,Amritsar,Punjab,Amritsar Tour,3,Car,2900,1500,600,1000,500,9200,10580,Available
+P40,D10,Amritsar,Punjab,Amritsar Tour,3,Flight,3600,1500,600,1000,500,9900,11385,Available
